@@ -1,55 +1,55 @@
-# Niyam Paneru
+# Hi, I'm Niyam.
 
-Hi, I'm Niyam. I build backends, browser automation, voice systems, and side projects that have a habit of getting bigger than planned.
+**I build backends, browser automation and AI tools from Nepal.**
 
-Most of my projects begin with curiosity. Some end with documentation. The rest are still negotiating.
+Mostly Python and TypeScript, with Rust for the occasional oversized problem. My projects tend to start with “I could automate that.” This page is what happens next.
 
-## Where to dig in
+[Portfolio](https://niyampaneru.me/) · [Email](mailto:niyampaneru79@gmail.com) · [Merged contribution](https://github.com/TanbirRamim/open-source-radar/pull/511)
 
-Some people go outside when they're bored. I create another repository.
+**Open to remote backend and automation work.** Written, asynchronous collaboration works best for me.
 
-**[reastream](https://github.com/Niyam-Paneru/reastream)** — I asked a reverse-engineering tool for a few records. It responded with **1.26 GB** of JSON. We clearly had different definitions of "a few." I wrote a Rust streaming reader; [one measured run](https://github.com/Niyam-Paneru/reastream/blob/main/docs/measurements/README.md) kept **6.55 MB** of records. My laptop and I have a healthy relationship now. We just needed to set some memory boundaries.
+## Start here
 
-**[Attended Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge)** — I wanted an AI that could use websites on my behalf. Somewhere along the way, I became responsible for supervising its internet privileges. I built the JavaScript control core that checks permissions, stale pages and uncertain writes before it gets another turn. The Chrome driver lives elsewhere.
+### [reastream](https://github.com/Niyam-Paneru/reastream) · Rust
 
-**[Metric Integrity](https://github.com/Niyam-Paneru/metric-integrity)** — Four bookings out of 34 calls: **11.8%**. Four out of 14 callers who wanted to book: **28.6%**. The business didn't improve, but the spreadsheet experienced tremendous personal growth. This Python module makes that distinction explicit. The calls are synthetic, not customer results.
+A CLI and library for extracting useful records from large REA analysis JSON, including Windows UTF-16LE output. This began when “a few records” arrived as **1.26 GB** of JSON. We had different definitions of “a few.”
 
-**[AI Booking Workflow](https://github.com/Niyam-Paneru/ai-booking-workflow)** — A receptionist offers 10 AM and 11 AM. The caller asks for 2 PM.
+[One recorded workload](https://github.com/Niyam-Paneru/reastream/blob/main/docs/measurements/README.md) retained **6.55 MB** of selected data. That's a projection of needed records, not compression of the original file.
 
-> **AI:** You're booked!  
-> **Calendar:** News to me.
+[Run it](https://github.com/Niyam-Paneru/reastream/blob/main/docs/usage.md) · [Read the code](https://github.com/Niyam-Paneru/reastream/tree/main/src)
 
-A Python state machine that only creates a booking value for an offered and confirmed slot. No live calendar integration in this repo.
+### [Attended Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge) · JavaScript
 
-## Other things I could have simply ignored
+For the moment when a website says nothing and your finger says “click again.”
 
-| Project | How we got here |
-| --- | --- |
-| [Temporal Memory Core](https://github.com/Niyam-Paneru/temporal-memory-core) | Keeping track of what happened is hard enough. Keeping track of when you found out what happened is another repository, apparently. It separates when a fact was true from when the system learned it. |
-| [Voice Pipeline Guard](https://github.com/Niyam-Paneru/voice-pipeline-guard) | The AI finally has the perfect answer. The caller is now making lunch. Audio validation and timing checks to keep late responses from being delivered. |
-| [Ubuntu Phone Compute Bridge](https://github.com/Niyam-Paneru/ubuntu-phone-compute-bridge) | My phone has multiple CPU cores. For most of its career, they've been used to load the next YouTube video. I felt there was room for professional development. A Windows-to-phone job controller with result validation. Not a hosted compute service. |
-| [Relic Zero](https://github.com/Niyam-Paneru/relic-zero) | Everybody's building AI agents. I put a panda in charge of a secret invitation network. We all have different priorities. A game-rules prototype with one-use tokens and state validation, not an audited security system. |
+A control core that checks permissions and page freshness, records intent before a write, and blocks retries when the previous result is uncertain. The browser driver is separate.
 
-## Currently consuming my free time
+[Timeout walkthrough](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/walkthrough.md) · [Run the checks](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/verification.md)
 
-**Niyam-AI** — I'm building a personal AI to save myself time. So far, it has discovered a remarkably efficient way to consume it. It's a private project focused on remembering what matters, learning from corrections and getting better over time.
+### [Metric Integrity](https://github.com/Niyam-Paneru/metric-integrity) · Python
 
-**Niyam Guard** — I wanted to spend less time on my phone, so naturally I started developing an Android application that requires me to spend more time on my phone. I'm building a private Android Device Owner app to make distraction blocking harder to bypass, with recovery mechanisms so I don't accidentally lock myself out of my own phone. Still in development.
+Four bookings. Divide by all 34 calls: **11.8%**. Divide by the 14 flagged with booking intent: **28.6%**. No extra appointments; the spreadsheet just got promoted.
 
-## Languages I argue with
+A reporting module for booking-call metrics that carries the denominator, evidence and valuation assumptions alongside each figure. The examples are synthetic.
 
-Python, TypeScript, JavaScript, Rust and occasionally C, whenever I want the computer to remind me that memory has consequences.
+[Inspect the example](https://github.com/Niyam-Paneru/metric-integrity/blob/main/src/metric_integrity/demo.py) · [Run the checks](https://github.com/Niyam-Paneru/metric-integrity/blob/main/docs/verification.md)
 
-FastAPI, Node.js, Playwright, PostgreSQL and React are in the mix too.
+## Smaller pieces, specific problems
 
-PostgreSQL and I have a relatively healthy relationship. JavaScript and I are working on ours.
+- **[AI Booking Workflow](https://github.com/Niyam-Paneru/ai-booking-workflow)** — Python state machine that requires an offered slot and explicit confirmation before creating a booking value. No live calendar integration.
+- **[Temporal Memory Core](https://github.com/Niyam-Paneru/temporal-memory-core)** — Selects eligible memories using permissions, supersession, when facts were true and when they became known.
+- **[Voice Pipeline Guard](https://github.com/Niyam-Paneru/voice-pipeline-guard)** — Audio validation and timing checks that mark responses ineligible for display when timing evidence is missing or too late.
 
----
+## Contributing beyond my own repos
 
-Some repositories are standalone projects; some are public pieces of larger private ones. I've tried to leave enough code and evidence in each to make it clear what's actually there.
+[Open Source Radar · merged PR #511](https://github.com/TanbirRamim/open-source-radar/pull/511): contributed six mocked tests for GitHub API rate limits, retries, permanent errors and retry exhaustion. Apparently “try again” needs an exit strategy too.
 
-From an earlier project: [DentSignal's Twilio chapter](https://github.com/Niyam-Paneru/dentsignal-twilio-evidence), sanitized historical telephony code, not a deployable receptionist.
+## Currently on my desk
 
-Anyway, I was supposed to be working on something else when I wrote this.
+**Niyam-AI** — a private personal-assistant project exploring memory, corrections and model evaluation.
 
-[Portfolio](https://niyampaneru.me/) · [More repositories](https://github.com/Niyam-Paneru?tab=repositories) · [Email](mailto:niyampaneru79@gmail.com)
+**Niyam Guard** — a private Android distraction-blocking app with recovery paths, still in development. Building an app to spend less time on my phone has been an interesting opening move.
+
+**Tools I use:** Python, TypeScript / JavaScript, Rust · FastAPI, Node.js, PostgreSQL, Playwright, React.
+
+[More repositories](https://github.com/Niyam-Paneru?tab=repositories)
