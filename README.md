@@ -1,32 +1,18 @@
 # Niyam Paneru
 
-**Backend & Automation Developer · Nepal**
+Backend developer in Nepal. I build APIs, browser automation and AI tools with **Python, TypeScript and Rust**.
 
-I build APIs, browser automation and AI tools with **Python, TypeScript and Rust**.
+Five-minute task. Three-day automation. Excellent use of my time.
 
-Give me a five-minute task and I’ll spend three days automating it. Excellent use of my time. Anyway, here are the results.
+[Portfolio](https://niyampaneru.me/) · [Email](mailto:niyampaneru79@gmail.com) · [All projects](PROJECTS.md)
 
-[Portfolio](https://niyampaneru.me/) · [Email me](mailto:niyampaneru79@gmail.com) · [All public projects](https://github.com/Niyam-Paneru/Niyam-Paneru/blob/main/PROJECTS.md)
+## Selected projects
 
-## Projects you can try
+- **Browser Bridge** — A form demo that recovers after a timeout and prevents duplicate tickets. [Code](https://github.com/Niyam-Paneru/attended-browser-bridge) · [Watch the demo](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/media/demo.gif)
+- **reastream** — Extract selected records from large JSON files. Built for a 1.26 GB export. [Code](https://github.com/Niyam-Paneru/reastream) · [Try the sample](https://github.com/Niyam-Paneru/reastream/blob/main/RUN.md#try-it)
+- **Metric Integrity** — See why the same four bookings can produce two different success rates. [Code](https://github.com/Niyam-Paneru/metric-integrity) · [See the example](https://github.com/Niyam-Paneru/metric-integrity#four-bookings-two-denominators)
+- **CSV Rescue** — Inspect and repair a messy CSV in your browser, then download the result. [Try it](https://niyampaneru.me/csv-rescue.html)
 
-| Project | Try it |
-| --- | --- |
-| **[Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge)**<br>A form demo that recovers after a timeout and prevents duplicate tickets. | [Watch the demo](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/media/demo.gif) |
-| **[reastream](https://github.com/Niyam-Paneru/reastream)**<br>A Rust tool that extracts selected records from large JSON files. The original input was 1.26 GB. | [Run the small sample](https://github.com/Niyam-Paneru/reastream/blob/main/RUN.md#try-it) |
-| **[Metric Integrity](https://github.com/Niyam-Paneru/metric-integrity)**<br>Shows how four bookings produce two different rates by changing which calls count. | [Read the example](https://github.com/Niyam-Paneru/metric-integrity#four-bookings-two-denominators) |
-| **[CSV Rescue](https://niyampaneru.me/csv-rescue.html)**<br>Finds problems in a CSV, lets you inspect each repair, and exports the result. | [Open the demo](https://niyampaneru.me/csv-rescue.html) |
+Currently building **Niyam-AI**, my personal assistant, and an Android app for managing distractions.
 
-I’m also building **Niyam-AI**, my personal assistant, and an Android app that blocks distracting apps. I keep finding loopholes. I keep being the person who put them there.
-
-[My merged retry and rate-limit tests for Open Source Radar](https://github.com/TanbirRamim/open-source-radar/pull/511)
-
----
-
-<a name="meet-momo"></a>
-<table>
-<tr>
-<td width="112" align="center"><a href="https://niyampaneru.me/momo.html"><img src="assets/momo/companion.webp" width="88" alt="Momo the red panda. Open his room."></a></td>
-<td><strong>Momo, the resident red panda.</strong><br>Zero commits. Somehow still the favourite.<br><a href="https://niyampaneru.me/momo.html">Hang out with Momo</a> — drag him around, give him a snack, or let him follow your cursor.</td>
-</tr>
-</table>
+I also contributed [retry and rate-limit tests to Open Source Radar](https://github.com/TanbirRamim/open-source-radar/pull/511).
