@@ -10,11 +10,28 @@
 
 Mostly Python and TypeScript, with Rust for the occasional oversized problem. My projects tend to start with “I could automate that.” This page is what happens next.
 
-[Portfolio](https://niyampaneru.me/) · [Email](mailto:niyampaneru79@gmail.com) · [Merged contribution](https://github.com/TanbirRamim/open-source-radar/pull/511)
+[Portfolio](https://niyampaneru.me/) · [Public projects](PROJECTS.md) · [Email](mailto:niyampaneru79@gmail.com) · [Merged contribution](https://github.com/TanbirRamim/open-source-radar/pull/511)
 
 **Open to remote backend and automation work.** Written, asynchronous collaboration works best for me.
 
 ## Start here
+
+### [Attended Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge) · JavaScript
+
+For the moment when a website says nothing and your finger says “click again.”
+
+A runnable local form and server that save a ticket, let the response time out, then verify the stored result. Repeating the same operation is blocked before another write. Includes a durable journal, failure tests and an actual browser recording.
+
+[Run locally](https://github.com/Niyam-Paneru/attended-browser-bridge#run-it-locally) · [See the demo](https://github.com/Niyam-Paneru/attended-browser-bridge) · [Verification and limits](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/verification.md)
+
+<details>
+<summary>Watch the recorded timeout demo</summary>
+
+[![Actual local browser demo: the ticket is saved, the response times out, a repeated operation is blocked, and a separate lookup verifies the result.](https://raw.githubusercontent.com/Niyam-Paneru/attended-browser-bridge/main/docs/media/demo.gif)](https://github.com/Niyam-Paneru/attended-browser-bridge#run-it-locally)
+
+Synthetic ticket service, one local server and retained storage. The repository explains the boundaries and how to reproduce the recording.
+
+</details>
 
 ### [reastream](https://github.com/Niyam-Paneru/reastream) · Rust
 
@@ -23,14 +40,6 @@ A CLI and library for extracting useful records from large REA analysis JSON, in
 [One recorded workload](https://github.com/Niyam-Paneru/reastream/blob/main/docs/measurements/README.md) retained **6.55 MB** of selected data. That's a projection of needed records, not compression of the original file.
 
 [Run it](https://github.com/Niyam-Paneru/reastream/blob/main/docs/usage.md) · [Read the code](https://github.com/Niyam-Paneru/reastream/tree/main/src)
-
-### [Attended Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge) · JavaScript
-
-For the moment when a website says nothing and your finger says “click again.”
-
-A control core that checks permissions and page freshness, records intent before a write, and blocks retries when the previous result is uncertain. The browser driver is separate.
-
-[Timeout walkthrough](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/walkthrough.md) · [Run the checks](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/verification.md)
 
 ### [Metric Integrity](https://github.com/Niyam-Paneru/metric-integrity) · Python
 
@@ -58,4 +67,4 @@ A reporting module for booking-call metrics that carries the denominator, eviden
 
 **Tools I use:** Python, TypeScript / JavaScript, Rust · FastAPI, Node.js, PostgreSQL, Playwright, React.
 
-[More repositories](https://github.com/Niyam-Paneru?tab=repositories)
+[Browse the public project guide](PROJECTS.md) · [All repositories](https://github.com/Niyam-Paneru?tab=repositories)
