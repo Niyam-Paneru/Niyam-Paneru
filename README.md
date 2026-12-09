@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Niyam Paneru — Curiosity, with a commit history. idea = 'small script'; scope += curiosity" src="assets/header-light.svg" width="1200">
+</picture>
+
 # Hi, I'm Niyam.
 
 **I build backends, browser automation and AI tools from Nepal.**
@@ -32,7 +38,7 @@ Four bookings. Divide by all 34 calls: **11.8%**. Divide by the 14 flagged with 
 
 A reporting module for booking-call metrics that carries the denominator, evidence and valuation assumptions alongside each figure. The examples are synthetic.
 
-[Inspect the example](https://github.com/Niyam-Paneru/metric-integrity/blob/main/src/metric_integrity/demo.py) · [Run the checks](https://github.com/Niyam-Paneru/metric-integrity/blob/main/docs/verification.md)
+[Visual example](https://github.com/Niyam-Paneru/metric-integrity#four-bookings-two-denominators) · [Run the demo](https://github.com/Niyam-Paneru/metric-integrity#try-it) · [Read the code](https://github.com/Niyam-Paneru/metric-integrity/blob/main/src/metric_integrity/demo.py)
 
 ## Smaller pieces, specific problems
 

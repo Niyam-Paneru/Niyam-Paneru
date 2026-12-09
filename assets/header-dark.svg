@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="header-title-dark header-desc-dark">
+  <title id="header-title-dark">Niyam Paneru — Curiosity, with a commit history.</title>
+  <desc id="header-desc-dark">A playful code note reads: idea equals small script; scope increases with curiosity.</desc>
+
+  <rect x="1" y="1" width="1198" height="298" rx="24" fill="#141C2D" stroke="#303A50" stroke-width="2"/>
+
+  <text x="54" y="65" fill="#C3B2E3" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="28" font-weight="700" letter-spacing="3">NIYAM PANERU</text>
+  <line x1="345" y1="54" x2="1146" y2="54" stroke="#3F4661" stroke-width="2"/>
+
+  <text x="50" y="157" fill="#F6EEE1" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="72" font-weight="700" letter-spacing="-1.15">Curiosity, with a commit history.</text>
+
+  <rect x="52" y="200" width="1096" height="62" rx="12" fill="#222D44" stroke="#3A4560" stroke-width="2"/>
+  <text x="80" y="243" fill="#D9C9F2" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="38" xml:space="preserve"><tspan>idea</tspan><tspan fill="#BCC5D4"> = </tspan><tspan fill="#EEB99B">'small script'</tspan><tspan fill="#BCC5D4">; </tspan><tspan>scope</tspan><tspan fill="#BCC5D4"> += </tspan><tspan>curiosity</tspan></text>
+</svg>

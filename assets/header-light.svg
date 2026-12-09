@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="header-title-light header-desc-light">
+  <title id="header-title-light">Niyam Paneru — Curiosity, with a commit history.</title>
+  <desc id="header-desc-light">A playful code note reads: idea equals small script; scope increases with curiosity.</desc>
+
+  <rect x="1" y="1" width="1198" height="298" rx="24" fill="#F6F3EC" stroke="#D9D4CB" stroke-width="2"/>
+
+  <text x="54" y="65" fill="#65527F" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="28" font-weight="700" letter-spacing="3">NIYAM PANERU</text>
+  <line x1="345" y1="54" x2="1146" y2="54" stroke="#CFC5DD" stroke-width="2"/>
+
+  <text x="50" y="157" fill="#272533" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="72" font-weight="700" letter-spacing="-1.15">Curiosity, with a commit history.</text>
+
+  <rect x="52" y="200" width="1096" height="62" rx="12" fill="#ECE5F3" stroke="#D6CCE3" stroke-width="2"/>
+  <text x="80" y="243" fill="#56416F" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="38" xml:space="preserve"><tspan>idea</tspan><tspan fill="#595361"> = </tspan><tspan fill="#934B37">'small script'</tspan><tspan fill="#595361">; </tspan><tspan>scope</tspan><tspan fill="#595361"> += </tspan><tspan>curiosity</tspan></text>
+</svg>
