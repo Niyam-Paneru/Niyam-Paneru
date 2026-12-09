@@ -1,4 +1,4 @@
-<img align="right" width="122" src="assets/enter-duck.webp" alt="A very determined rubber duck pressing Enter.">
+<img align="right" width="16%" src="assets/enter-duck.webp" alt="A very determined rubber duck pressing Enter.">
 
 # Hey, I’m Niyam.
 
