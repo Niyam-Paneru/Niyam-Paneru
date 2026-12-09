@@ -1,17 +1,32 @@
-# Hey, I’m Niyam.
+# Niyam Paneru
 
-I build backends and browser tools in Nepal. My Android app blocks the apps I waste time on. Unfortunately, I know a guy who can change the settings.
+**Backend & Automation Developer · Nepal**
+
+I build APIs, browser automation and AI tools with **Python, TypeScript and Rust**.
+
+Give me a five-minute task and I’ll spend three days automating it. Excellent use of my time. Anyway, here are the results.
+
+[Portfolio](https://niyampaneru.me/) · [Email me](mailto:niyampaneru79@gmail.com) · [All public projects](https://github.com/Niyam-Paneru/Niyam-Paneru/blob/main/PROJECTS.md)
+
+## Projects you can try
+
+| Project | Try it |
+| --- | --- |
+| **[Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge)**<br>A form demo that recovers after a timeout and prevents duplicate tickets. | [Watch the demo](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/media/demo.gif) |
+| **[reastream](https://github.com/Niyam-Paneru/reastream)**<br>A Rust tool that extracts selected records from large JSON files. The original input was 1.26 GB. | [Run the small sample](https://github.com/Niyam-Paneru/reastream/blob/main/RUN.md#try-it) |
+| **[Metric Integrity](https://github.com/Niyam-Paneru/metric-integrity)**<br>Shows how four bookings produce two different rates by changing which calls count. | [Read the example](https://github.com/Niyam-Paneru/metric-integrity#four-bookings-two-denominators) |
+| **[CSV Rescue](https://niyampaneru.me/csv-rescue.html)**<br>Finds problems in a CSV, lets you inspect each repair, and exports the result. | [Open the demo](https://niyampaneru.me/csv-rescue.html) |
+
+I’m also building **Niyam-AI**, my personal assistant, and an Android app that blocks distracting apps. I keep finding loopholes. I keep being the person who put them there.
+
+[My merged retry and rate-limit tests for Open Source Radar](https://github.com/TanbirRamim/open-source-radar/pull/511)
+
+---
 
 <a name="meet-momo"></a>
-<a href="https://niyampaneru.me/momo.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Niyam-Paneru/Niyam-Paneru/main/assets/momo/lunch-still.png"><img width="780" src="https://raw.githubusercontent.com/Niyam-Paneru/Niyam-Paneru/main/assets/momo/lunch.gif" alt="I ask Momo the red panda how many dumplings he ate. He’s hiding one behind his back. His answer is ‘Today?’ Play against him."></picture></a>
-
-**[Guard my lunch from Momo →](https://niyampaneru.me/momo.html)** · [Portfolio](https://niyampaneru.me/) · [Email me about remote work](mailto:niyampaneru79@gmail.com)
-
-## Things I’ve built
-
-- **[Attended Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge#readme)** — The page timed out. Naturally, I clicked Submit again, harder. Watch the replay and count how many tickets the server saved.
-- **[reastream](https://github.com/Niyam-Paneru/reastream#try-it)** — I needed a few fields. The tool handed me 1.26 GB of JSON. Technically, yes, my fields were in there.
-- **[Metric Integrity](https://github.com/Niyam-Paneru/metric-integrity#four-bookings-two-denominators)** — Four bookings became both 11.8% and 28.6%. You can see exactly where the other twenty calls went.
-- **[CSV Rescue](https://niyampaneru.me/csv-rescue.html)** — Open a messy sample in your browser, inspect each repair, and download the cleaned file.
-
-I’m also building memory for **Niyam-AI**, my personal assistant. [Browse the rest of my projects](https://github.com/Niyam-Paneru/Niyam-Paneru/blob/main/PROJECTS.md) or [see my merged retry tests for Open Source Radar](https://github.com/TanbirRamim/open-source-radar/pull/511).
+<table>
+<tr>
+<td width="112" align="center"><a href="https://niyampaneru.me/momo.html"><img src="assets/momo/companion.webp" width="88" alt="Momo the red panda. Open his room."></a></td>
+<td><strong>Momo, the resident red panda.</strong><br>Zero commits. Somehow still the favourite.<br><a href="https://niyampaneru.me/momo.html">Hang out with Momo</a> — drag him around, give him a snack, or let him follow your cursor.</td>
+</tr>
+</table>
