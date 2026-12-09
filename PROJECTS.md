@@ -34,4 +34,4 @@ If you have a minute, try breaking the form. If you have a gigabyte of JSON, I c
 
 - **[Open Source Radar](https://github.com/Niyam-Paneru/open-source-radar)** is my contribution fork. I wrote [six mocked retry and rate-limit tests](https://github.com/TanbirRamim/open-source-radar/pull/511) that merged upstream.
 - **[Concord MCP](https://github.com/Niyam-Paneru/concord-mcp)** is a fork of [Get Concord’s project](https://github.com/Get-Concord-AI/concord-mcp). Follow the upstream link for the original project.
-- **[Profile repository](https://github.com/Niyam-Paneru/Niyam-Paneru)** is where this guide and the keyboard duck live.
+- **[Profile repository](https://github.com/Niyam-Paneru/Niyam-Paneru)** contains this guide and the overview on my GitHub profile.

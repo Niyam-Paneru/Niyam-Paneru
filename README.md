@@ -1,22 +1,27 @@
-<img align="right" width="16%" src="assets/enter-duck.webp" alt="A very determined rubber duck pressing Enter.">
+# Hi, I’m Niyam.
 
-# Hey, I’m Niyam.
+I’m a developer in Nepal. I build backends, automate browser work, and write the occasional Rust tool when a JSON file gets bigger than my patience.
 
-I build backends, browser automation and AI tools in Nepal. Right now I’m making an Android app to keep me off my phone. Every time I test it, my screen time goes up.
+[Portfolio](https://niyampaneru.me/) · [Email me about remote work](mailto:niyampaneru79@gmail.com) · [Project index](https://github.com/Niyam-Paneru/Niyam-Paneru/blob/main/PROJECTS.md)
 
-[Portfolio](https://niyampaneru.me/) · [Email me about remote work](mailto:niyampaneru79@gmail.com)
+## Try something I built
 
-## Go on, click Submit again.
+### [Attended Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge)
 
-The page timed out. Did your form go through? I’d click again too. This is how we end up with two support tickets and a third one about the first two.
+A support form times out *after* saving your ticket. Click it again and watch the request counter stay at one. [Watch the replay](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/media/demo.gif) or [run it locally](https://github.com/Niyam-Paneru/attended-browser-bridge#run-it-locally).
 
-In my [Attended Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge) demo, the server saves your ticket and takes too long to reply. Try again and the bridge blocks the second write. A separate lookup shows which ticket actually landed.
+### [reastream](https://github.com/Niyam-Paneru/reastream)
 
-[Watch the short replay](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/media/demo.gif) · [Run it locally](https://github.com/Niyam-Paneru/attended-browser-bridge#run-it-locally)
+I needed a few records buried in a 1.26 GB JSON file. This Rust CLI reads it in chunks and keeps the fields I need. [Try the tiny sample](https://github.com/Niyam-Paneru/reastream#try-it).
 
-### Two more things I built
+### [Metric Integrity](https://github.com/Niyam-Paneru/metric-integrity)
 
-- **[reastream](https://github.com/Niyam-Paneru/reastream)** · I wanted a few records. The JSON file was **1.26 GB**. This Rust tool reads it in chunks. [One run kept 6.55 MB of selected data.](https://github.com/Niyam-Paneru/reastream/blob/main/docs/measurements/README.md)
-- **[Metric Integrity](https://github.com/Niyam-Paneru/metric-integrity)** · Four bookings out of 34 calls, or four out of the 14 flagged for booking intent? This Python demo gets **11.8%** and **28.6%** from the same synthetic call log. [See the four bookings.](https://github.com/Niyam-Paneru/metric-integrity#four-bookings-two-denominators)
+How do four bookings become both an 11.8% and a 28.6% success rate? Change which calls count. [See both calculations](https://github.com/Niyam-Paneru/metric-integrity#four-bookings-two-denominators).
 
-I’m also building **Niyam-AI**, a private assistant project where I’m working on memory and corrections. For public code, here are [my other projects](https://github.com/Niyam-Paneru/Niyam-Paneru/blob/main/PROJECTS.md) and [six retry tests I contributed to Open Source Radar](https://github.com/TanbirRamim/open-source-radar/pull/511).
+Prefer something you can try in a browser? [Load the sample in CSV Rescue](https://niyampaneru.me/csv-rescue.html) and inspect what it repairs.
+
+## On my desk
+
+I’m working on memory and corrections for **Niyam-AI**, my personal assistant, and an Android app to keep me off my phone. Testing the second one has been great for my screen time.
+
+[My merged retry tests for Open Source Radar](https://github.com/TanbirRamim/open-source-radar/pull/511)
