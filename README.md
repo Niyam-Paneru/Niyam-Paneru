@@ -1,70 +1,22 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Niyam Paneru — Curiosity, with a commit history. idea = 'small script'; scope += curiosity" src="assets/header-light.svg" width="1200">
-</picture>
+<img align="right" width="122" src="assets/enter-duck.webp" alt="A very determined rubber duck pressing Enter.">
 
-# Hi, I'm Niyam.
+# Hey, I’m Niyam.
 
-**I build backends, browser automation and AI tools from Nepal.**
+I build backends, browser automation and AI tools in Nepal. Right now I’m making an Android app to keep me off my phone. Every time I test it, my screen time goes up.
 
-Mostly Python and TypeScript, with Rust for the occasional oversized problem. My projects tend to start with “I could automate that.” This page is what happens next.
+[Portfolio](https://niyampaneru.me/) · [Email me about remote work](mailto:niyampaneru79@gmail.com)
 
-[Portfolio](https://niyampaneru.me/) · [Public projects](PROJECTS.md) · [Email](mailto:niyampaneru79@gmail.com) · [Merged contribution](https://github.com/TanbirRamim/open-source-radar/pull/511)
+## Go on, click Submit again.
 
-**Open to remote backend and automation work.** Written, asynchronous collaboration works best for me.
+The page timed out. Did your form go through? I’d click again too. This is how we end up with two support tickets and a third one about the first two.
 
-## Start here
+In my [Attended Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge) demo, the server saves your ticket and takes too long to reply. Try again and the bridge blocks the second write. A separate lookup shows which ticket actually landed.
 
-### [Attended Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge) · JavaScript
+[Watch the short replay](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/media/demo.gif) · [Run it locally](https://github.com/Niyam-Paneru/attended-browser-bridge#run-it-locally)
 
-For the moment when a website says nothing and your finger says “click again.”
+### Two more things I built
 
-A runnable local form and server that save a ticket, let the response time out, then verify the stored result. Repeating the same operation is blocked before another write. Includes a durable journal, failure tests and an actual browser recording.
+- **[reastream](https://github.com/Niyam-Paneru/reastream)** · I wanted a few records. The JSON file was **1.26 GB**. This Rust tool reads it in chunks. [One run kept 6.55 MB of selected data.](https://github.com/Niyam-Paneru/reastream/blob/main/docs/measurements/README.md)
+- **[Metric Integrity](https://github.com/Niyam-Paneru/metric-integrity)** · Four bookings out of 34 calls, or four out of the 14 flagged for booking intent? This Python demo gets **11.8%** and **28.6%** from the same synthetic call log. [See the four bookings.](https://github.com/Niyam-Paneru/metric-integrity#four-bookings-two-denominators)
 
-[Run locally](https://github.com/Niyam-Paneru/attended-browser-bridge#run-it-locally) · [See the demo](https://github.com/Niyam-Paneru/attended-browser-bridge) · [Verification and limits](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/verification.md)
-
-<details>
-<summary>Watch the recorded timeout demo</summary>
-
-[![Actual local browser demo: the ticket is saved, the response times out, a repeated operation is blocked, and a separate lookup verifies the result.](https://raw.githubusercontent.com/Niyam-Paneru/attended-browser-bridge/main/docs/media/demo.gif)](https://github.com/Niyam-Paneru/attended-browser-bridge#run-it-locally)
-
-Synthetic ticket service, one local server and retained storage. The repository explains the boundaries and how to reproduce the recording.
-
-</details>
-
-### [reastream](https://github.com/Niyam-Paneru/reastream) · Rust
-
-A CLI and library for extracting useful records from large REA analysis JSON, including Windows UTF-16LE output. This began when “a few records” arrived as **1.26 GB** of JSON. We had different definitions of “a few.”
-
-[One recorded workload](https://github.com/Niyam-Paneru/reastream/blob/main/docs/measurements/README.md) retained **6.55 MB** of selected data. That's a projection of needed records, not compression of the original file.
-
-[Run it](https://github.com/Niyam-Paneru/reastream/blob/main/docs/usage.md) · [Read the code](https://github.com/Niyam-Paneru/reastream/tree/main/src)
-
-### [Metric Integrity](https://github.com/Niyam-Paneru/metric-integrity) · Python
-
-Four bookings. Divide by all 34 calls: **11.8%**. Divide by the 14 flagged with booking intent: **28.6%**. No extra appointments; the spreadsheet just got promoted.
-
-A reporting module for booking-call metrics that carries the denominator, evidence and valuation assumptions alongside each figure. The examples are synthetic.
-
-[Visual example](https://github.com/Niyam-Paneru/metric-integrity#four-bookings-two-denominators) · [Run the demo](https://github.com/Niyam-Paneru/metric-integrity#try-it) · [Read the code](https://github.com/Niyam-Paneru/metric-integrity/blob/main/src/metric_integrity/demo.py)
-
-## Smaller pieces, specific problems
-
-- **[AI Booking Workflow](https://github.com/Niyam-Paneru/ai-booking-workflow)** — Python state machine that requires an offered slot and explicit confirmation before creating a booking value. No live calendar integration.
-- **[Temporal Memory Core](https://github.com/Niyam-Paneru/temporal-memory-core)** — Selects eligible memories using permissions, supersession, when facts were true and when they became known.
-- **[Voice Pipeline Guard](https://github.com/Niyam-Paneru/voice-pipeline-guard)** — Audio validation and timing checks that mark responses ineligible for display when timing evidence is missing or too late.
-
-## Contributing beyond my own repos
-
-[Open Source Radar · merged PR #511](https://github.com/TanbirRamim/open-source-radar/pull/511): contributed six mocked tests for GitHub API rate limits, retries, permanent errors and retry exhaustion. Apparently “try again” needs an exit strategy too.
-
-## Currently on my desk
-
-**Niyam-AI** — a private personal-assistant project exploring memory, corrections and model evaluation.
-
-**Niyam Guard** — a private Android distraction-blocking app with recovery paths, still in development. Building an app to spend less time on my phone has been an interesting opening move.
-
-**Tools I use:** Python, TypeScript / JavaScript, Rust · FastAPI, Node.js, PostgreSQL, Playwright, React.
-
-[Browse the public project guide](PROJECTS.md) · [All repositories](https://github.com/Niyam-Paneru?tab=repositories)
+I’m also building **Niyam-AI**, a private assistant project where I’m working on memory and corrections. For public code, here are [my other projects](https://github.com/Niyam-Paneru/Niyam-Paneru/blob/main/PROJECTS.md) and [six retry tests I contributed to Open Source Radar](https://github.com/TanbirRamim/open-source-radar/pull/511).
