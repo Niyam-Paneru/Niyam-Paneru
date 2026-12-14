@@ -13,11 +13,32 @@ node airwire-demo.js
 node --test
 ```
 
-The first line of output should contain the decoded greeting. The [demo](airwire-demo.js) then swaps a tone in the first letter. The [receiver](airwire.js) finds a perfectly valid tone but rejects the message because the checksum changed.
+The first line of output should contain the decoded greeting. The [demo](airwire-demo.js) then swaps a tone in the first letter. The [receiver](receiver.js) finds a perfectly valid tone but rejects the message because the checksum changed.
 
 Add `--save` to the demo command for a clean `postcard.wav` in the current directory. It never plays sound automatically or overwrites an existing file.
 
 The decoder expects aligned, 16 kHz mono PCM. It doesn’t try to find the beginning of a recording or correct for a noisy room. The checksum catches this example of accidental corruption. It cannot authenticate a sender.
+
+### The same note, upside down
+
+I multiplied every sample by −1. To my old receiver the message disappeared. It was looking for one particular sine wave, so the inverted signal got a negative score.
+
+The new [receiver](receiver.js) is a little experiment in weight-space programming. I set the weights directly. Each of 16 notes gets four rows of 640 weights, one each for sine, cosine and their negatives. ReLU keeps the positive responses. A second layer adds the four responses for each note. The two phases let it recognise a tone even when the first sample lands halfway up a wave.
+
+I tried all 16 notes at 16 starting phases and two volumes with a fixed sequence of noise. The [test](receiver.test.mjs) feeds each detector the same 512 synthetic tones. A refusal counts as a miss.
+
+| Detector | Correct tones |
+| --- | ---: |
+| Sine only | 192 / 512 |
+| Absolute sine response | 384 / 512 |
+| Four fixed ReLU units per note | 512 / 512 |
+| Ordinary sine and cosine magnitude | 512 / 512 |
+
+The conventional detector tied the network. I’d use it if I only needed a tone detector. The network gives me another experiment. I can zero just one output weight and lose the negative cosine response for one note, then restore it and watch the test pass.
+
+These numbers cover aligned synthetic tones. They say nothing about how well a phone microphone would pick up a message across a room.
+
+I borrowed the idea of testing a single weight repair from [ttm’s lab](https://github.com/ttm/weight-space-programming) and read the [original experiment logs](https://github.com/RikiyaT/lm_understand-logs). The audio example is my own. [Listen to the WAV](https://niyampaneru.me/assets/namaste.wav) or [try the decoder](https://niyampaneru.me/#systems).
 
 ## Four more you can run in a browser
 

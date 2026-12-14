@@ -1,3 +1,5 @@
+import { receive } from "./receiver.js";
+
 // A small public version of the idea behind Airwire. The receiver knows
 // the symbol boundaries and sample rate. No microphone or audio device.
 const rate = 16000;
@@ -45,17 +47,12 @@ function digitAt(pcm, start) {
 }
 
 export function decode(pcm) {
-  const step = 2 * samples;
-  if (!(pcm instanceof Int16Array) || !pcm.length || pcm.length % step) {
-    throw Error("incomplete frame");
-  }
-  const bytes = [];
-  for (let start = 0; start < pcm.length; start += step) {
-    bytes.push(16 * digitAt(pcm, start) + digitAt(pcm, start + samples));
-  }
-  const expected = bytes.pop();
-  if (crc8(bytes) !== expected) throw Error("checksum mismatch");
-  return new TextDecoder("utf-8", { fatal: true, ignoreBOM: true }).decode(Uint8Array.from(bytes));
+  return receive(pcm);
+}
+
+// Keep the original single-phase receiver as a control.
+export function baseline(pcm) {
+  return receive(pcm, frame => digitAt(frame, 0));
 }
 
 // Store the generated samples in a mono, signed 16-bit PCM WAV.
