@@ -1,4 +1,4 @@
-import { receive } from "./receiver.js";
+import { classify, receive } from "./receiver.js";
 
 // A small public version of the idea behind Airwire. The receiver knows
 // the symbol boundaries and sample rate. No microphone or audio device.
@@ -29,6 +29,19 @@ export function encode(text) {
     }
   }
   return result;
+}
+
+// Replace the low nibble of the first data byte. Leave the checksum intact
+// so the receiver has to detect the change from the waveform alone.
+export function changeOneTone(pcm) {
+  if (!(pcm instanceof Int16Array) || pcm.length < 4 * samples || pcm.length % (2 * samples)) {
+    throw Error("expected a postcard with at least one data byte");
+  }
+  const digit = classify(pcm.subarray(samples, 2 * samples));
+  const changed = pcm.slice();
+  const replacement = tones[(digit + 1) % tones.length];
+  for (let i = 0; i < samples; i++) changed[samples + i] = Math.round(replacement[i] * 2000);
+  return changed;
 }
 
 function digitAt(pcm, start) {

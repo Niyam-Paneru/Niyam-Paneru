@@ -1,5 +1,5 @@
 import { writeFileSync } from "node:fs";
-import { encode, decode, wave } from "./airwire.js";
+import { encode, decode, wave, changeOneTone } from "./airwire.js";
 
 const clean = encode("Namaste from Kathmandu");
 console.log("Decoded:", decode(clean));
@@ -9,8 +9,7 @@ if (process.argv.includes("--save")) {
 }
 
 // Replace the second tone of N with the corresponding tone of O.
-const damaged = clean.slice();
-damaged.set(encode("O").subarray(640, 1280), 640);
+const damaged = changeOneTone(clean);
 try {
   decode(damaged);
   throw Error("damaged frame accepted");

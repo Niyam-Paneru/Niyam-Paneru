@@ -8,7 +8,7 @@ I keep the full repositories for these projects private. The [public examples](e
 
 | Project | What I was trying to find out |
 | --- | --- |
-| [Airwire](experiments/airwire.js) | Can a small network with hand-written weights read a message sent as sound? |
+| [Airwire](https://niyampaneru.me/airwire.html) | Can a [receiver with hand-written weights](experiments/receiver.js) recover your message from a WAV? Change a tone and try again. |
 | [Clockfork](https://niyampaneru.me/#clockfork) | Can the same pair of orders produce two different totals after a restart? |
 | [Wasm Tandem](https://niyampaneru.me/#wasm-tandem) | Does a translator leave an unselected division by zero alone? |
 | [Callwitness](https://niyampaneru.me/#callwitness) | Which observation explains why a program can print five bytes but fails on six? |

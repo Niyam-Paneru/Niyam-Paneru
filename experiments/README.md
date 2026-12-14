@@ -4,7 +4,9 @@ These are standalone examples from my systems projects. All the inputs are synth
 
 ## Airwire
 
-The message is “Namaste from Kathmandu.” Each half-byte selects one of 16 frequencies from 600 to 2,100 Hz. At 40 milliseconds per tone the message and its checksum take 1.84 seconds.
+[Make a postcard in your browser](https://niyampaneru.me/airwire.html). Write up to 64 bytes of text, save the WAV, then open it in a fresh tab with **Read a saved WAV**. Try the same thing after changing one tone. The changed file still plays, but the receiver rejects it.
+
+The sample says “Namaste from Kathmandu”. Each half-byte selects one of 16 frequencies from 600 to 2,100 Hz. At 40 milliseconds per tone the message and its checksum take 1.84 seconds.
 
 With Node.js 20 or later, run these from this directory. No packages to install.
 
@@ -16,6 +18,14 @@ node --test
 The first line of output should contain the decoded greeting. The [demo](airwire-demo.js) then swaps a tone in the first letter. The [receiver](receiver.js) finds a perfectly valid tone but rejects the message because the checksum changed.
 
 Add `--save` to the demo command for a clean `postcard.wav` in the current directory. It never plays sound automatically or overwrites an existing file.
+
+To check a file you saved from the browser, put it next to [read-wav.js](read-wav.js) and run this command.
+
+```sh
+node read-wav.js airwire.wav
+```
+
+The reader prints the message as a JSON string. Invalid files and checksum failures exit with a nonzero status. It reads the canonical WAV layout from this example, up to 1 MiB.
 
 The decoder expects aligned, 16 kHz mono PCM. It doesn’t try to find the beginning of a recording or correct for a noisy room. The checksum catches this example of accidental corruption. It cannot authenticate a sender.
 
@@ -38,7 +48,7 @@ The conventional detector tied the network. I’d use it if I only needed a tone
 
 These numbers cover aligned synthetic tones. They say nothing about how well a phone microphone would pick up a message across a room.
 
-I borrowed the idea of testing a single weight repair from [ttm’s lab](https://github.com/ttm/weight-space-programming) and read the [original experiment logs](https://github.com/RikiyaT/lm_understand-logs). The audio example is my own. [Listen to the WAV](https://niyampaneru.me/assets/namaste.wav) or [try the decoder](https://niyampaneru.me/#systems).
+I borrowed the idea of testing a single weight repair from [ttm’s lab](https://github.com/ttm/weight-space-programming) and read the [original experiment logs](https://github.com/RikiyaT/lm_understand-logs). The audio example is my own. [Listen to the WAV](https://niyampaneru.me/assets/namaste.wav) or [try the decoder](https://niyampaneru.me/airwire.html).
 
 ## Four more you can run in a browser
 
