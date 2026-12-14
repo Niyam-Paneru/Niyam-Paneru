@@ -1,15 +1,15 @@
-[![Niyam Paneru • Backend developer in Kathmandu, Nepal](assets/kathmandu.webp)](https://niyampaneru.me/)
+[![Niyam Paneru • Backend development and systems experiments in Kathmandu, Nepal](assets/kathmandu.webp)](https://niyampaneru.me/)
 
-I build APIs and automate browser tasks. I’m especially interested in what happens when a form says **“Try again”** and the database says **“Already saved.”**
+I write backend software in Python and TypeScript. I also spent some time making a WAV file say “Namaste from Kathmandu.” It sounds absolutely nothing like a person.
 
-[**Try the two-click demo**](https://niyampaneru.me/#ticket-demo) · [Portfolio](https://niyampaneru.me/) · [Email me](mailto:niyampaneru79@gmail.com)
+**[Airwire](experiments/airwire.js)** turns each byte into two tones. A second function recovers the message from the audio samples alone. [Run the example](experiments/README.md) and see what happens when one tone changes.
 
-## Three things you can check
+## More experiments with sample data
 
-- **[Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge)** saves a ticket, loses the reply and blocks a second write. [Watch the replay](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/media/demo.gif) or [run it locally](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/RUN.md#run-it-locally).
-- **[reastream](https://github.com/Niyam-Paneru/reastream)** reads a large JSON export in chunks. On [one measured run](https://github.com/Niyam-Paneru/reastream/blob/main/docs/measurements/README.md), my Rust tool kept 19,962 records from a 1.26 GB file.
-- **[Niyam Lab](https://niyampaneru.me/case-study-niyam-lab.html)** lets my Windows laptop send jobs to an Android phone. [Try the Python check](https://github.com/Niyam-Paneru/ubuntu-phone-compute-bridge/blob/main/RUN.md#try-the-contract-without-a-phone) with a good result and a damaged one.
+- **Relay** — A supplier import stopped after saving a price. I built a retry screen that shows which changes the worker applied, skipped or set aside for review.
+- **Phosphor** — I’m experimenting with playing waves backwards to locate their source. Two sensors can get surprisingly close. Put them in the wrong places and the estimate wanders off.
+- **Wardenpack** — A reviewer wants two findings from a larger report. I’m working on how they can check those two without getting a copy of the rest.
 
-I also contributed [retry and rate-limit tests to Open Source Radar](https://github.com/TanbirRamim/open-source-radar/pull/511). [Browse the rest of my projects](PROJECTS.md).
+[**Try four other experiments**](https://niyampaneru.me/#systems) · [Browse the projects](PROJECTS.md) · [My contribution to Open Source Radar](https://github.com/TanbirRamim/open-source-radar/pull/511)
 
-**Working together** — I’m open to remote backend and automation work. I work in writing, from the first bug report to the test that proves the fix.
+I’m open to remote backend and automation work. I work in writing. [Email me](mailto:niyampaneru79@gmail.com)
