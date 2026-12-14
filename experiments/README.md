@@ -2,7 +2,7 @@
 
 [Run the demos](https://niyampaneru.me/#systems) · [Project index](../PROJECTS.md)
 
-Start with the [RISC-V interpreter, wave tank, crash replay and terrain renderer](systems). The code here runs separately from my larger private projects. From this directory run `node --test` with Node.js 20 or later. You don't need to install packages.
+Try the [digit reader, instruction discovery, attention and reversal experiments](bench) or the [RISC-V interpreter, wave tank, crash replay and terrain renderer](systems). The code here runs separately from my larger private projects. From this directory run `node --test` with Node.js 20 or later. You don't need to install packages.
 
 | Example | Try it | What the example actually runs |
 | --- | --- | --- |

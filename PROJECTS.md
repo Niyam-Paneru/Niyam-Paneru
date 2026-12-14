@@ -2,6 +2,13 @@
 
 [Profile](https://github.com/Niyam-Paneru) · [Portfolio](https://niyampaneru.me/) · [Email](mailto:niyampaneru79@gmail.com)
 
+## On my desk
+
+- **[One bad pixel](https://niyampaneru.me/reader.html)**. Turn up the brightness, edit 11 weights, then take out the one pixel they're counting on. [Model and measurements](experiments/bench).
+- **[Instruction discovery](experiments/bench/guess.mjs)**. Identify a five-bit program, then meet the other program with an identical alibi.
+- **[Reversible Machine](https://niyampaneru.me/#rewind-machine)**. Reconstruct 108 steps of a cellular automaton from its last two rows. [Rewind code](experiments/bench/history.js).
+- **[Attention Audit](https://niyampaneru.me/#attention)**. Change a lookup query without changing the quotation query. Repeat a wrong hint until it wins. [Two-role model](experiments/bench/attention.js).
+
 ## Systems you can try
 
 The browser examples below run independently. The larger projects live in private repositories.
@@ -11,7 +18,7 @@ The browser examples below run independently. The larger projects live in privat
 | [CapRV](https://niyampaneru.me/#caprv) | Zoom into the Mandelbrot set. Each view runs a 29-instruction program on a small RISC-V interpreter. My kernel is a separate project for a virtual board. | [Interpreter](experiments/systems/rv.js) |
 | [Phosphor](https://niyampaneru.me/#phosphor) | Move a wave source, then change the openings in the wall. The full project tries to infer where the waves began. | [Wave equation](experiments/systems/waves.js) |
 | [Clockfork](https://niyampaneru.me/#clockfork) | Keep order IDs across a restart and compare the totals for all 84 schedules. | [Enumerator](experiments/systems/schedules.js) |
-| [Sagarmatha](https://niyampaneru.me/) | Drag the mountain or draw the contour lines. | [Renderer](experiments/systems/relief.js) · [Data credits](experiments/systems#elevation-data) |
+| [Sagarmatha](https://niyampaneru.me/terrain.html) | Drag the mountain or draw the contour lines. | [Renderer](experiments/systems/relief.js) · [Data credits](experiments/systems#elevation-data) |
 
 ## Smaller experiments
 

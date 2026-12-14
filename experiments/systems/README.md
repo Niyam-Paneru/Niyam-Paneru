@@ -20,7 +20,7 @@ There are two initial delivery orders and 24 possible timer orders. For each ini
 
 ### [Sagarmatha](https://niyampaneru.me/terrain.html) · [Renderer](relief.js)
 
-The header is a projection of a height grid. To reproduce an image, download [khumbu.bin](https://niyampaneru.me/assets/range/khumbu.bin) to this directory and run the following as a Node.js module. The output is raw RGBA, one byte per channel.
+The [mountain viewer](https://niyampaneru.me/terrain.html) displays a projection of a height grid. To reproduce an image, download [khumbu.bin](https://niyampaneru.me/assets/range/khumbu.bin) to this directory and run the following as a Node.js module. The output is raw RGBA, one byte per channel.
 
 ```js
 import {readFileSync, writeFileSync} from "node:fs";

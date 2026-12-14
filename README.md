@@ -1,17 +1,27 @@
-<a href="https://niyampaneru.me/"><img src="assets/sagarmatha.jpg" width="100%" alt="Niyam Paneru · Backend and systems developer in Kathmandu, Nepal. Open my portfolio."></a>
+<a href="https://github.com/Niyam-Paneru/Niyam-Paneru/blob/main/experiments/bench/cover.mjs"><img src="assets/knot.png" width="100%" alt="Niyam Paneru · Backend and systems developer, Kathmandu. Read the code that drew this knot."></a>
 
-I work mostly in Python and TypeScript. I started learning C to find out where my variables live. Somewhere along the way I ended up writing a small RISC-V kernel.
+I write Python and TypeScript. I picked up C to understand where my variables live. One thing led to another and now I have a database. I’ve since been informed that several exist.
 
-<a href="https://niyampaneru.me/#caprv"><img src="assets/caprv.png" width="32%" alt="CapRV · Zoom into a fractal drawn by RISC-V instructions"></a>
-<a href="https://niyampaneru.me/#phosphor"><img src="assets/phosphor.png" width="32%" alt="Phosphor · Move a wave source and change the slits"></a>
-<a href="https://niyampaneru.me/#clockfork"><img src="assets/clockfork.png" width="32%" alt="Clockfork · Replay a crash that turns 18 into 29"></a>
+**[Portfolio](https://niyampaneru.me/)** &nbsp; / &nbsp; [Project index](PROJECTS.md) &nbsp; / &nbsp; [Email](mailto:niyampaneru79@gmail.com)
 
-**[Run demos](https://niyampaneru.me/#systems)** · [Source](experiments/systems) · [Projects](PROJECTS.md) · [Email](mailto:niyampaneru79@gmail.com)
+### Things I can explain to a compiler
 
-### In the repos
+**[Instruction discovery](experiments/bench/guess.mjs)**<br>
+My program narrowed 320 possibilities down to one in three questions. I swapped two answers it never asked for. It was still very pleased with itself.
 
-- **[reastream](https://github.com/Niyam-Paneru/reastream)** · A Rust reader for large REA exports. My [1.26 GB test file](https://github.com/Niyam-Paneru/reastream/blob/main/docs/measurements/README.md) had 6.55 MB of records I actually wanted.
-- **[Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge)** · Save a ticket, lose the reply, retry, restart the server. Check how many tickets survived.
-- **[Wasm Tandem](https://niyampaneru.me/#wasm-tandem)** · One branch divides by zero. [The WebAssembly example](experiments/experiments.js) lets you find out when that matters.
+**[A machine with no undo stack](experiments/bench/history.js)**<br>
+It runs backwards from two rows of bits. Those bits also decide where the dots go on [the knot above](experiments/bench/cover.mjs). Yes, I wrote a renderer for a README.
 
-I’m open to remote backend work. [Portfolio](https://niyampaneru.me/) · [How I drew the mountain](https://niyampaneru.me/terrain.html) · [Elevation credits](experiments/systems#elevation-data)
+**[An attention span you can edit](experiments/bench/attention.js)**<br>
+The record says 105. Someone says 104. I fixed the weights so the record wins. Then someone said 104 another 63 times. [Try it](https://niyampaneru.me/#attention).
+
+**[One bad pixel](experiments/bench)**<br>
+I edited 11 weights in a handwriting classifier. The simplest competing fix was one subtraction. Annoyingly competitive subtraction.
+
+### Useful even if you have hobbies
+
+- [Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge) checks whether a timed-out form already saved your ticket before trying again.
+- [Metric Integrity](https://github.com/Niyam-Paneru/metric-integrity) keeps track of which calls went into a booking rate. Four bookings can look a lot more impressive if you quietly lose twenty calls.
+- [Temporal Memory Core](https://github.com/Niyam-Paneru/temporal-memory-core) keeps “when it happened” separate from “when I found out.”
+
+I’m open to remote backend work. [Tell me what broke](mailto:niyampaneru79@gmail.com).
