@@ -5,14 +5,15 @@ These small public programs stand alone. Run the following in this directory wit
 ```sh
 node guess.mjs
 node --test checks.test.mjs
+node window.mjs > desk.svg
 node cover.mjs > print.svg
 ```
 
 ## One bad pixel
 
-[Use the digit reader](https://niyampaneru.me/) · [Test all 400 digits](https://niyampaneru.me/reader.html) · [Weights](digits.json) · [Inference](model.js) · [Fit](fit.py)
+[Test all 400 digits](https://niyampaneru.me/reader.html) · [Weights](digits.json) · [Inference](model.js) · [Fit](fit.py)
 
-The reader on the site is a fresh, public 64 → 12 → 10 integer network inspired by my separate kernel experiment. This one runs in JavaScript. It uses 1,200 training images, 197 development examples and the last 400 images for evaluation. I chose the front-page 8 from the development set. I reused the same 400 images for all comparisons. This split doesn't guarantee separate writers.
+The reader on the site is a fresh, public 64 → 12 → 10 integer network inspired by my separate kernel experiment. This one runs in JavaScript. It uses 1,200 training images, 197 development examples and the last 400 images for evaluation. I reused the same 400 images for all comparisons. This split doesn't guarantee separate writers.
 
 Add 32 to each input pixel. Before the first ReLU, each neuron picks up 32 times the sum of its weights. Pixel zero is normally blank in this data. Replacing its weight with the negative sum of all the other weights cancels any uniform offset. One row already sums to zero, so only 11 weights change. The original remains untouched. Switch back to the original model or press Reset to undo the edit.
 
@@ -36,9 +37,13 @@ The checked-in data is sufficient to run the comparisons. To refit with Python, 
 
 Adapted from E. Alpaydin and C. Kaynak, [Optical Recognition of Handwritten Digits](https://doi.org/10.24432/C50P49), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html). Resplit and encoded each 8 × 8 image as base-17 pixel characters. I added the offset and stuck-pixel conditions. The work by [Takehi, Teoh, Zhang and Khattab](https://rikiyat.github.io/blog/weight-space-programming/) prompted the direct weight-edit experiment.
 
-## Why the banner is tied in a knot
+## A window in Kathmandu
 
-[The generator](cover.mjs) projects a tube onto the page. Its 256 sections use successive backwards steps of [the reversible machine](history.js) to set the sizes of the printed dots. Change the initial row and rerun the generator. The profile uses a raster export of the SVG.
+[The profile scene](../../assets/window.svg) starts as a 432 × 136 grid. [The renderer](window.mjs) draws the view from back to front, then joins matching runs of pixels on adjacent lines into rectangles. Resize the SVG to see the sleeping cat up close. A fixed seed keeps the skyline in place. Only the tea and the cursor move, and both respect reduced motion.
+
+## The knot print
+
+[The generator](cover.mjs) projects a tube onto the page. Its 256 sections use successive backwards steps of [the reversible machine](history.js) to set the sizes of the printed dots. Change the initial row and rerun the generator. The [previous profile banner](../../assets/knot.png) was a raster export of that SVG.
 
 For two rows A and B, a step gives B and A XOR Rule30(B). Applying the same XOR again recovers A. The browser [demo](https://niyampaneru.me/#rewind-machine) also draws the preceding rows to show the trajectory. The drawing is never used as a backup. Each Rewind recomputes every step. A bit flip makes this very apparent.
 
