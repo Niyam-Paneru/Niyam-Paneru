@@ -1,37 +1,41 @@
-# The project shelf
+# Projects by problem
 
-If you have a minute, try breaking the form. If you have a gigabyte of JSON, I can also explain how that happened.
+[Profile](https://github.com/Niyam-Paneru) · [Portfolio](https://niyampaneru.me/) · [Email](mailto:niyampaneru79@gmail.com)
 
-[Back to my GitHub profile](https://github.com/Niyam-Paneru) · [Portfolio](https://niyampaneru.me/)
+## Try one in the browser
 
-## Three places to start
+| What you can do | What to look for |
+| --- | --- |
+| [Submit a ticket twice](https://niyampaneru.me/#ticket-demo) | The simulated reply times out. The second click finds one saved ticket. |
+| [Change the booking rate](https://niyampaneru.me/#metrics) | Four bookings give 11.8% or 28.6% depending on which calls you count. |
+| [Clean up a CSV](https://niyampaneru.me/csv-rescue.html) | Review proposed changes before downloading. The file stays in your tab. |
 
-- **[Attended Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge)** — Submit a ticket to a local server that saves it and takes too long to reply. Try submitting again, then check what the server actually saved. [Run the demo](https://github.com/Niyam-Paneru/attended-browser-bridge#run-it-locally).
-- **[reastream](https://github.com/Niyam-Paneru/reastream)** — Pull selected records out of a large REA analysis JSON file with Rust. It reads the input in chunks and holds the selected output in memory. [See the measured workload](https://github.com/Niyam-Paneru/reastream/blob/main/docs/measurements/README.md).
-- **[Metric Integrity](https://github.com/Niyam-Paneru/metric-integrity)** — Change which calls count and see what happens to the booking rate. The sample uses synthetic calls and labels the assumptions behind each number. [See the example](https://github.com/Niyam-Paneru/metric-integrity#four-bookings-two-denominators).
+## Automation and data
 
-## Booking, calls and audio
+- [Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge) runs the retry experiment against a local Node.js server. Its [HTTP demo](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/demo/prove.mjs) restarts the service before reading back the ticket.
+- [reastream](https://github.com/Niyam-Paneru/reastream) extracts selected fields from REA exports in Rust. [The measurements](https://github.com/Niyam-Paneru/reastream/blob/main/docs/measurements/README.md) cover one UTF-16LE file.
+- [Ubuntu Phone Compute Bridge](https://github.com/Niyam-Paneru/ubuntu-phone-compute-bridge) sends named jobs over SSH. You can run the result checks without a phone.
+- [Metric Integrity](https://github.com/Niyam-Paneru/metric-integrity) records the numerator, denominator and assumptions behind each figure.
 
-- **[AI Booking Workflow](https://github.com/Niyam-Paneru/ai-booking-workflow)** — Walk a booking through an offered time, a selection and an explicit confirmation. Your app supplies the slots and handles the calendar.
-- **[Voice Pipeline Guard](https://github.com/Niyam-Paneru/voice-pipeline-guard)** — Check a WAV file and the time each stage took. The caller can use the result to decide whether a reply is still timely enough to display.
-- **[AI Sales Call Guard](https://github.com/Niyam-Paneru/ai-sales-call-guard)** — Give it the call mode, disclosure and suppression flags, and daily counts. It checks the policy before your app decides whether to dial.
-- **[DentSignal Twilio Evidence](https://github.com/Niyam-Paneru/dentsignal-twilio-evidence)** — Sanitized excerpts from an earlier telephony integration. The full service and the commit history referenced here are private.
+## Conversations and bookings
 
-## Memory, learning and research
+- [AI Booking Workflow](https://github.com/Niyam-Paneru/ai-booking-workflow) separates picking a slot from confirming it. The host app owns the calendar.
+- [Voice Pipeline Guard](https://github.com/Niyam-Paneru/voice-pipeline-guard) checks WAV input and whether a reply missed its deadline.
+- [AI Sales Call Guard](https://github.com/Niyam-Paneru/ai-sales-call-guard) checks a proposed call against a supplied policy. The sample never dials.
+- [DentSignal Twilio Evidence](https://github.com/Niyam-Paneru/dentsignal-twilio-evidence) traces a call through public excerpts from an earlier integration.
 
-- **[Temporal Memory Core](https://github.com/Niyam-Paneru/temporal-memory-core)** — A fact changed on Monday. Your assistant learned on Friday. What could it have told you on Wednesday? Explore both dates, permissions and corrections in Python.
-- **[Learning Evidence Core](https://github.com/Niyam-Paneru/learning-evidence-core)** — Track what someone finished with help and what they could do again on their own. Old evidence can come due for a refresher.
-- **[Human-Gated Research](https://github.com/Niyam-Paneru/human-gated-research)** — Model a research proposal and the one-use approval attached to it. Change the proposal and the old approval no longer fits.
-- **[Opportunity Intelligence Core](https://github.com/Niyam-Paneru/opportunity-intelligence-core)** — Give it opportunity records to normalize, filter and rank. It suggests what evidence to collect next.
+## Memory and decisions
 
-## Automation and small experiments
+- [Temporal Memory Core](https://github.com/Niyam-Paneru/temporal-memory-core) separates when an event happened from when an assistant learned about it.
+- [Agent Policy Core](https://github.com/Niyam-Paneru/agent-policy-core) checks an action’s permissions and prior attempts using an in-memory journal.
+- [Human-Gated Research](https://github.com/Niyam-Paneru/human-gated-research) tests what happens to an approval when the recipient changes.
+- [Learning Evidence Core](https://github.com/Niyam-Paneru/learning-evidence-core) separates guided practice from independent recall.
+- [Opportunity Intelligence Core](https://github.com/Niyam-Paneru/opportunity-intelligence-core) deduplicates and ranks listings using supplied evidence.
 
-- **[Agent Policy Core](https://github.com/Niyam-Paneru/agent-policy-core)** — Check what a tool is allowed to do, how fresh its evidence is, and whether it already tried the action. Includes an in-memory journal.
-- **[Ubuntu Phone Compute Bridge](https://github.com/Niyam-Paneru/ubuntu-phone-compute-bridge)** — Define a job in PowerShell and check the reported result in Python. The executor supplies the hardware and artifacts.
-- **[Relic Zero](https://github.com/Niyam-Paneru/relic-zero)** — A small JavaScript experiment in passing a one-use invitation through an in-memory relay.
+## A small game
 
-## Around the rest of GitHub
+[Relic Zero](https://github.com/Niyam-Paneru/relic-zero) passes a panda between players with single-use invitations. The panda has a surprisingly detailed audit trail.
 
-- **[Open Source Radar](https://github.com/Niyam-Paneru/open-source-radar)** is my contribution fork. I wrote [six mocked retry and rate-limit tests](https://github.com/TanbirRamim/open-source-radar/pull/511) that merged upstream.
-- **[Concord MCP](https://github.com/Niyam-Paneru/concord-mcp)** is a fork of [Get Concord’s project](https://github.com/Get-Concord-AI/concord-mcp). Follow the upstream link for the original project.
-- **[Profile repository](https://github.com/Niyam-Paneru/Niyam-Paneru)** contains this guide and the overview on my GitHub profile.
+## Open source
+
+I wrote [retry and rate-limit tests](https://github.com/TanbirRamim/open-source-radar/pull/511) that merged into Open Source Radar. My copies of [Open Source Radar](https://github.com/Niyam-Paneru/open-source-radar), [Concord MCP](https://github.com/Niyam-Paneru/concord-mcp) and [verifiedNepal](https://github.com/Niyam-Paneru/verified-nepal) are contribution forks. The original projects are maintained by [TanbirRamim](https://github.com/TanbirRamim/open-source-radar), [Get Concord](https://github.com/Get-Concord-AI/concord-mcp) and [onlyutils](https://github.com/onlyutils/verified-nepal).

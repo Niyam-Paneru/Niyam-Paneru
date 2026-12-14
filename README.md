@@ -1,18 +1,15 @@
-# Niyam Paneru
+[![Niyam Paneru • Backend developer in Kathmandu, Nepal](assets/kathmandu.webp)](https://niyampaneru.me/)
 
-Backend developer in Nepal. I build APIs, browser automation and AI tools with **Python, TypeScript and Rust**.
+I build APIs and automate browser tasks. I’m especially interested in what happens when a form says **“Try again”** and the database says **“Already saved.”**
 
-Five-minute task. Three-day automation. Excellent use of my time.
+[**Try the two-click demo**](https://niyampaneru.me/#ticket-demo) · [Portfolio](https://niyampaneru.me/) · [Email me](mailto:niyampaneru79@gmail.com)
 
-[Portfolio](https://niyampaneru.me/) · [Email](mailto:niyampaneru79@gmail.com) · [All projects](PROJECTS.md)
+## Three things you can check
 
-## Selected projects
+- **[Browser Bridge](https://github.com/Niyam-Paneru/attended-browser-bridge)** saves a ticket, loses the reply and blocks a second write. [Watch the replay](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/media/demo.gif) or [run it locally](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/RUN.md#run-it-locally).
+- **[reastream](https://github.com/Niyam-Paneru/reastream)** reads a large JSON export in chunks. On [one measured run](https://github.com/Niyam-Paneru/reastream/blob/main/docs/measurements/README.md), my Rust tool kept 19,962 records from a 1.26 GB file.
+- **[Niyam Lab](https://niyampaneru.me/case-study-niyam-lab.html)** lets my Windows laptop send jobs to an Android phone. [Try the Python check](https://github.com/Niyam-Paneru/ubuntu-phone-compute-bridge/blob/main/RUN.md#try-the-contract-without-a-phone) with a good result and a damaged one.
 
-- **Browser Bridge** — A form demo that recovers after a timeout and prevents duplicate tickets. [Code](https://github.com/Niyam-Paneru/attended-browser-bridge) · [Watch the demo](https://github.com/Niyam-Paneru/attended-browser-bridge/blob/main/docs/media/demo.gif)
-- **reastream** — Extract selected records from large JSON files. Built for a 1.26 GB export. [Code](https://github.com/Niyam-Paneru/reastream) · [Try the sample](https://github.com/Niyam-Paneru/reastream/blob/main/RUN.md#try-it)
-- **Metric Integrity** — See why the same four bookings can produce two different success rates. [Code](https://github.com/Niyam-Paneru/metric-integrity) · [See the example](https://github.com/Niyam-Paneru/metric-integrity#four-bookings-two-denominators)
-- **CSV Rescue** — Inspect and repair a messy CSV in your browser, then download the result. [Try it](https://niyampaneru.me/csv-rescue.html)
+I also contributed [retry and rate-limit tests to Open Source Radar](https://github.com/TanbirRamim/open-source-radar/pull/511). [Browse the rest of my projects](PROJECTS.md).
 
-Currently building **Niyam-AI**, my personal assistant, and an Android app for managing distractions.
-
-I also contributed [retry and rate-limit tests to Open Source Radar](https://github.com/TanbirRamim/open-source-radar/pull/511).
+**Working together** — I’m open to remote backend and automation work. I work in writing, from the first bug report to the test that proves the fix.
