@@ -1,6 +1,17 @@
-# Five small experiments
+# Systems experiments
 
-These are standalone examples from my systems projects. All the inputs are synthetic. You can read and run this code without access to the full repositories.
+[Run the demos](https://niyampaneru.me/#systems) · [Project index](../PROJECTS.md)
+
+Start with the [RISC-V interpreter, wave tank, crash replay and terrain renderer](systems). The code here runs separately from my larger private projects. From this directory run `node --test` with Node.js 20 or later. You don't need to install packages.
+
+| Example | Try it | What the example actually runs |
+| --- | --- | --- |
+| [Clockfork](https://niyampaneru.me/#clockfork) | Keep the order IDs through a restart. | [84 schedules](systems/schedules.js) cover the possible event orders in the model. |
+| [Wasm Tandem](https://niyampaneru.me/#wasm-tandem) | Change the input from 1 to 0. | One real WebAssembly module returns 7 or traps. The LLVM comparison lives in the full project. |
+| [Callwitness](https://niyampaneru.me/#callwitness) | Put READY on its own line. | A UTF-8 byte count models one observed write length. No kernel policy runs here. |
+| [Blackbox](https://niyampaneru.me/#blackbox) | Restore a missing reading. | Two sample values bound the change time to a shorter interval. |
+
+[Browser example source](experiments.js) · [Behavior tests](experiments.test.mjs) · [Airwire tests](airwire.test.mjs) · [Project guide](../PROJECTS.md)
 
 ## Airwire
 
@@ -49,14 +60,3 @@ The conventional detector tied the network. I’d use it if I only needed a tone
 These numbers cover aligned synthetic tones. They say nothing about how well a phone microphone would pick up a message across a room.
 
 I borrowed the idea of testing a single weight repair from [ttm’s lab](https://github.com/ttm/weight-space-programming) and read the [original experiment logs](https://github.com/RikiyaT/lm_understand-logs). The audio example is my own. [Listen to the WAV](https://niyampaneru.me/assets/namaste.wav) or [try the decoder](https://niyampaneru.me/airwire.html).
-
-## Four more you can run in a browser
-
-| Example | Try it | What the example actually runs |
-| --- | --- | --- |
-| [Clockfork](https://niyampaneru.me/#clockfork) | Keep the order IDs through a restart. | An in-memory ledger replays one duplicate delivery. |
-| [Wasm Tandem](https://niyampaneru.me/#wasm-tandem) | Change the input from 1 to 0. | One real WebAssembly module returns 7 or traps. The LLVM comparison lives in the full project. |
-| [Callwitness](https://niyampaneru.me/#callwitness) | Put READY on its own line. | A UTF-8 byte count models one observed write length. No kernel policy runs here. |
-| [Blackbox](https://niyampaneru.me/#blackbox) | Restore a missing reading. | Two sample values bound the change time to a shorter interval. |
-
-[Browser example source](experiments.js) · [Behavior tests](experiments.test.mjs) · [Airwire tests](airwire.test.mjs) · [Project guide](../PROJECTS.md)

@@ -2,14 +2,22 @@
 
 [Profile](https://github.com/Niyam-Paneru) · [Portfolio](https://niyampaneru.me/) · [Email](mailto:niyampaneru79@gmail.com)
 
-## Recent systems projects
+## Systems you can try
 
-I keep the full repositories for these projects private. The [public examples](experiments/README.md) include five runnable versions, written separately with invented inputs.
+The browser examples below run independently. The larger projects live in private repositories.
+
+| Project | Try it | Source |
+| --- | --- | --- |
+| [CapRV](https://niyampaneru.me/#caprv) | Zoom into the Mandelbrot set. Each view runs a 29-instruction program on a small RISC-V interpreter. My kernel is a separate project for a virtual board. | [Interpreter](experiments/systems/rv.js) |
+| [Phosphor](https://niyampaneru.me/#phosphor) | Move a wave source, then change the openings in the wall. The full project tries to infer where the waves began. | [Wave equation](experiments/systems/waves.js) |
+| [Clockfork](https://niyampaneru.me/#clockfork) | Keep order IDs across a restart and compare the totals for all 84 schedules. | [Enumerator](experiments/systems/schedules.js) |
+| [Sagarmatha](https://niyampaneru.me/) | Drag the mountain or draw the contour lines. | [Renderer](experiments/systems/relief.js) · [Data credits](experiments/systems#elevation-data) |
+
+## Smaller experiments
 
 | Project | What I was trying to find out |
 | --- | --- |
-| [Airwire](https://niyampaneru.me/airwire.html) | Can a [receiver with hand-written weights](experiments/receiver.js) recover your message from a WAV? Change a tone and try again. |
-| [Clockfork](https://niyampaneru.me/#clockfork) | Can the same pair of orders produce two different totals after a restart? |
+| [WordOpt](https://niyampaneru.me/#wordopt) | Do opposite shifts always cancel out on a 32-bit integer? |
 | [Wasm Tandem](https://niyampaneru.me/#wasm-tandem) | Does a translator leave an unselected division by zero alone? |
 | [Callwitness](https://niyampaneru.me/#callwitness) | Which observation explains why a program can print five bytes but fails on six? |
 | [Blackbox](https://niyampaneru.me/#blackbox) | How much can a log with missing observations tell us about when a response changed? |
@@ -17,11 +25,10 @@ I keep the full repositories for these projects private. The [public examples](e
 | Wardenpack | Can a reviewer with a trusted digest check selected findings while the rest of a report stays private? |
 | Ladder | An agent edits a draft after approval. Which version is it allowed to use? |
 | Trapdoor Replay | Can a timeline of event categories explain an incident without storing people’s names or message bodies? |
-| Phosphor | Can two recordings of a wave tell me where it started? |
 | TwinFrame | What stays on screen when the renderer quits halfway through a frame? |
 | FilePulse | Can a watcher find a replacement file of the same size after missing the notification? |
 
-Airwire, Phosphor, TwinFrame and FilePulse are part of Systems Lab. First Light explores how a single instruction changes a frame. CacheScope measures how memory access time changes as the working set grows.
+Phosphor, TwinFrame and FilePulse are part of Systems Lab. First Light explores how a single instruction changes a frame. CacheScope measures how memory access time changes as the working set grows.
 
 ## More browser demos
 
